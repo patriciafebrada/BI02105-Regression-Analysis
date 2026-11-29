@@ -1,0 +1,12 @@
+---
+title: "BI02105 Formative Assessment 12: Regression Analysis"
+author: "Patricia Febrada | BI02105-Section 4"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE, fig.width = 7, fig.height = 5)
